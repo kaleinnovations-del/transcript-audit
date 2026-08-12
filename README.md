@@ -24,7 +24,7 @@ One file. No account, no signup, no service.
 ```bash
 mkdir -p ~/.claude/skills/transcript-audit
 curl -o ~/.claude/skills/transcript-audit/SKILL.md \
-  https://raw.githubusercontent.com/USER/transcript-audit/main/SKILL.md
+  https://raw.githubusercontent.com/kaleinnovations-del/transcript-audit/main/SKILL.md
 ```
 
 Or just copy [`SKILL.md`](SKILL.md) into `~/.claude/skills/transcript-audit/` by hand. It's a markdown file — read it before you install it. (You should do that with every skill you install, including this one.)
