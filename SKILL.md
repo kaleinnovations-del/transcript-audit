@@ -5,7 +5,7 @@ description: Audit a video transcript, blog post, or article against the user's 
 
 # Transcript Audit
 
-Someone sent you a 40-minute video about how to work with AI agents. Or a blog post. Or a thread. It sounds compelling. Before you rebuild your setup around it — check whether any of it actually applies to you.
+Someone sent you a 40-minute video about how to work with coding agents. Or a blog post. Or a thread. It sounds compelling. Before you rebuild your setup around it — check whether any of it actually applies to you.
 
 Run this when a transcript, article, or URL shows up and the real question is *"does this apply to me?"*
 

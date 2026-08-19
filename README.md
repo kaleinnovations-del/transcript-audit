@@ -1,6 +1,6 @@
 # transcript-audit
 
-**You just watched a 40-minute video about how to work with AI agents. Does any of it actually apply to you?**
+**You just watched a 40-minute video about how to work with coding agents. Does any of it actually apply to you?**
 
 A skill for Claude Code and other agent harnesses that audits a transcript, article, or thread against your *real* setup — before you rebuild anything around it.
 

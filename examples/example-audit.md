@@ -1,6 +1,6 @@
 # Example audit
 
-A real run, lightly redacted. The source was a video on "leveling up your AI agent setup" — the kind that circulates constantly. Three concrete recommendations.
+A real run, lightly redacted. The source was a video on "leveling up your agent setup" — the kind that circulates constantly. Three concrete recommendations.
 
 The point of this example isn't the specific verdicts. It's the shape: **most claims resolve to *already-have-it* or *adopt-partially*, and one of them had already been decided weeks earlier and forgotten.**
 
